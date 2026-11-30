@@ -30,8 +30,8 @@ details:
   telemetry: none
   romanian_language: true
 indicators:
-  popcon_rank: 16671
-  stars: 3004
+  popcon_rank: 16533
+  stars: 3006
   stars_url: https://github.com/mypaint/mypaint
   latest_release: 2020-05
   in_ubuntu_repos: true

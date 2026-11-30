@@ -31,8 +31,8 @@ details:
   telemetry: none
   romanian_language: true
 indicators:
-  popcon_rank: 42459
-  stars: 2463
+  popcon_rank: 42646
+  stars: 2489
   stars_url: https://github.com/synfig/synfig
   latest_release: 2026-03
   in_ubuntu_repos: true

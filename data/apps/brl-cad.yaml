@@ -30,7 +30,7 @@ details:
   romanian_language: false
 indicators:
   popcon_rank:
-  stars: 1045
+  stars: 1047
   stars_url: https://github.com/BRL-CAD/brlcad
   latest_release: 2026-11
   in_ubuntu_repos: false

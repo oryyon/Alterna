@@ -30,7 +30,7 @@ details:
   romanian_language: true
 indicators:
   popcon_rank:
-  stars: 251
+  stars: 252
   stars_url: https://github.com/mate-desktop/atril/tree/master
   latest_release: 2026-08
   in_ubuntu_repos: false

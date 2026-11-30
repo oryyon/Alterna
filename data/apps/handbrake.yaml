@@ -30,11 +30,11 @@ details:
   telemetry: none
   romanian_language: false
 indicators:
-  popcon_rank: 7377
-  stars: 25091
+  popcon_rank:
+  stars: 25184
   stars_url: https://github.com/HandBrake/HandBrake
   latest_release: 2026-06
-  in_ubuntu_repos: true
+  in_ubuntu_repos: false
 sources:
 - https://handbrake.fr
 - https://github.com/HandBrake/HandBrake

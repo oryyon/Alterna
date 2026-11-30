@@ -29,7 +29,7 @@ details:
   telemetry: none
   romanian_language: true
 indicators:
-  popcon_rank: 2627
+  popcon_rank: 2628
   stars:
   stars_url: https://invent.kde.org/graphics/okular
   latest_release:

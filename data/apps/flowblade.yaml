@@ -27,8 +27,8 @@ details:
   telemetry: none
   romanian_language: false
 indicators:
-  popcon_rank: 18140
-  stars: 3109
+  popcon_rank: 18138
+  stars: 3112
   stars_url: https://github.com/jliljebl/flowblade
   latest_release: 2026-05
   in_ubuntu_repos: true

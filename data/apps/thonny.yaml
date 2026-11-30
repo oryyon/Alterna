@@ -27,8 +27,8 @@ details:
   telemetry: none
   romanian_language: false
 indicators:
-  popcon_rank: 10412
-  stars: 4014
+  popcon_rank: 10407
+  stars: 4024
   stars_url: https://github.com/thonny/thonny
   latest_release: 2026-10
   in_ubuntu_repos: true

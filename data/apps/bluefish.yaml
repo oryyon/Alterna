@@ -29,7 +29,7 @@ details:
   telemetry: none
   romanian_language: true
 indicators:
-  popcon_rank: 10751
+  popcon_rank: 10743
   stars:
   stars_url: https://sf.net/p/bluefish/code/
   latest_release:

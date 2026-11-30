@@ -37,8 +37,8 @@ details:
   telemetry: none
   romanian_language: true
 indicators:
-  popcon_rank: 10790
-  stars: 4281
+  popcon_rank: 10799
+  stars: 4288
   stars_url: https://github.com/clementine-player/Clementine
   latest_release: 2026-11
   in_ubuntu_repos: true

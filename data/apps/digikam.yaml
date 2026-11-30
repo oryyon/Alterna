@@ -30,7 +30,7 @@ details:
   telemetry: none
   romanian_language: true
 indicators:
-  popcon_rank: 10370
+  popcon_rank: 10400
   stars:
   stars_url: https://projects.kde.org/projects/extragear/graphics/digikam/digikam-software-compilation/repository
   latest_release:

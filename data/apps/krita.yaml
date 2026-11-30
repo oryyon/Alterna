@@ -31,11 +31,11 @@ details:
   romanian_language: true
 
 indicators:
-  popcon_rank: 7334
+  popcon_rank:
   stars: 8200
   stars_url: https://invent.kde.org/graphics/krita
   latest_release: "2026-09"
-  in_ubuntu_repos: true
+  in_ubuntu_repos: false
 
 sources:
 - https://krita.org

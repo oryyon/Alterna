@@ -26,11 +26,11 @@ details:
   telemetry: none
   romanian_language: true
 indicators:
-  popcon_rank: 865
+  popcon_rank:
   stars:
   stars_url: https://invisible-island.net/archives/lynx/tarballs/
   latest_release:
-  in_ubuntu_repos: true
+  in_ubuntu_repos: false
 sources:
 - https://lynx.invisible-island.net/
 - https://invisible-island.net/archives/lynx/tarballs/

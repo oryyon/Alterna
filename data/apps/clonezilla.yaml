@@ -24,8 +24,8 @@ details:
   telemetry: none
   romanian_language: false
 indicators:
-  popcon_rank: 15724
-  stars: 1037
+  popcon_rank: 15679
+  stars: 1039
   stars_url: https://github.com/stevenshiau/clonezilla
   latest_release: 2026-11
   in_ubuntu_repos: true

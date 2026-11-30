@@ -26,8 +26,8 @@ details:
   romanian_language: true
 
 indicators:
-  popcon_rank: 8562
-  stars: 6627
+  popcon_rank: 8516
+  stars: 6648
   stars_url: https://github.com/LibreCAD/LibreCAD
   latest_release: "2026-11"
   in_ubuntu_repos: true

@@ -29,8 +29,8 @@ details:
   telemetry: none
   romanian_language: true
 indicators:
-  popcon_rank: 3485
-  stars: 1770
+  popcon_rank: 3478
+  stars: 1768
   stars_url: https://github.com/quodlibet/quodlibet
   latest_release: 2025-05
   in_ubuntu_repos: true

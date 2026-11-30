@@ -23,8 +23,8 @@ details:
   romanian_language: true
 
 indicators:
-  popcon_rank: 19144
-  stars: 9347
+  popcon_rank: 19364
+  stars: 9350
   stars_url: https://github.com/oguzhaninan/Stacer
   latest_release: "2019-05"
   in_ubuntu_repos: true

@@ -33,9 +33,9 @@ details:
   romanian_language: false
 indicators:
   popcon_rank:
-  stars: 5752
+  stars: 5787
   stars_url: https://github.com/NatronGitHub/Natron
-  latest_release: 2024-09
+  latest_release: 2026-11
   in_ubuntu_repos: false
 sources:
 - https://natrongithub.github.io/

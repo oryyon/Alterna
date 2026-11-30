@@ -24,8 +24,8 @@ details:
   telemetry: none
   romanian_language: true
 indicators:
-  popcon_rank: 2748
-  stars: 105
+  popcon_rank: 2735
+  stars: 106
   stars_url: https://gitlab.xfce.org/xfce/thunar
   latest_release:
   in_ubuntu_repos: true

@@ -27,8 +27,8 @@ details:
   romanian_language: true
 
 indicators:
-  popcon_rank: 4811
-  stars: 19138
+  popcon_rank: 4797
+  stars: 19219
   stars_url: https://github.com/audacity/audacity
   latest_release: "2026-11"
   in_ubuntu_repos: true

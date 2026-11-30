@@ -25,7 +25,7 @@ details:
   telemetry: none
   romanian_language: true
 indicators:
-  popcon_rank: 2771
+  popcon_rank: 2765
   stars:
   stars_url: https://anongit.kde.org/konsole.git
   latest_release:

@@ -27,8 +27,8 @@ details:
   romanian_language: true
 
 indicators:
-  popcon_rank: 7148
-  stars: 3761
+  popcon_rank: 7117
+  stars: 3767
   stars_url: https://github.com/geany/geany
   latest_release: "2025-07"
   in_ubuntu_repos: true

@@ -29,8 +29,8 @@ details:
   telemetry: none
   romanian_language: false
 indicators:
-  popcon_rank: 11679
-  stars: 4301
+  popcon_rank: 11641
+  stars: 4318
   stars_url: https://github.com/RawTherapee/RawTherapee
   latest_release: 2026-07
   in_ubuntu_repos: true

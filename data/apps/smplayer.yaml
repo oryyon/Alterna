@@ -24,8 +24,8 @@ details:
   romanian_language: true
 
 indicators:
-  popcon_rank: 5635
-  stars: 1089
+  popcon_rank: 5618
+  stars: 1091
   stars_url: https://github.com/smplayer-dev/smplayer
   latest_release: 2026-11
   in_ubuntu_repos: true

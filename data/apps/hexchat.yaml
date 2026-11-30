@@ -28,7 +28,7 @@ details:
   romanian_language: false
 indicators:
   popcon_rank:
-  stars: 3224
+  stars: 3223
   stars_url: https://github.com/hexchat/hexchat
   latest_release: 2024-02
   in_ubuntu_repos: false
